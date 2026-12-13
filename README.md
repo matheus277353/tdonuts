@@ -5,10 +5,10 @@ O projeto parte do `tburguer` (hamburgueria) e foi **totalmente convertido** par
 
 | | Link |
 |---|---|
-| 🌐 Site (Vercel) | **`COLE_AQUI_A_URL_DO_SITE`** |
-| 🗄️ API (Backend próprio) | **`COLE_AQUI_A_URL_DA_API`** (ex.: `/menu`, `/pedidos`, `/health`) |
+| 🌐 Site (Vercel) | https://tdonuts.vercel.app |
+| 🗄️ API (Backend próprio) | https://tdonuts-api.vercel.app (ex.: `/health`, `/menu`, `/pedidos`) |
 
-> Os links são preenchidos depois do deploy (veja [Publicação](#publicação)).
+> Ambos publicados na Vercel (veja [Publicação](#publicação)).
 
 ---
 
